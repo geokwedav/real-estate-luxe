@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strait Luxury | Texas Luxury Real Estate & Lifestyle</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a1a1a;
+            --accent: #b8926a; /* Subtle champagne/bronze gold */
+            --bg-light: #faf9f6;
+            --text-muted: #666666;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--primary);
+            scroll-behavior: smooth;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, .serif {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 300;
+        }
+
+        .nav-link {
+            letter-spacing: 0.15em;
+            transition: all 0.4s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--accent);
+        }
+
+        .btn-luxury {
+            border: 1px solid var(--primary);
+            padding: 12px 32px;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 0.2em;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .btn-luxury:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .btn-filled {
+            background-color: var(--primary);
+            color: white;
+            padding: 12px 32px;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 0.2em;
+            transition: all 0.3s ease;
+        }
+
+        .btn-filled:hover {
+            background-color: var(--accent);
+        }
+
+        .hero-overlay {
+            background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.1));
+        }
+
+        .section-padding {
+            padding-top: 100px;
+            padding-bottom: 100px;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .feature-card {
+            border-bottom: 1px solid #e5e5e5;
+            padding-bottom: 2rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .feature-card:hover {
+            border-color: var(--accent);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-white/90 backdrop-blur-sm" id="navbar">
+        <div class="max-w-7xl mx-auto px-8 py-6 flex justify-between items-center">
+            <div class="text-2xl tracking-[0.3em] serif uppercase">
+                Strait <span class="font-light">Luxury</span>
+            </div>
+            
+            <div class="hidden lg:flex space-x-10 text-[10px] uppercase font-medium tracking-widest">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#team" class="nav-link">Meet Tamara</a>
+                <a href="#listings" class="nav-link">Search Homes</a>
+                <a href="#neighborhoods" class="nav-link">Neighborhoods</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#contact" class="nav-link">Connect</a>
+            </div>
+
+            <a href="#contact" class="hidden md:block btn-luxury">
+                Get in Touch
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="lg:hidden">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M4 8h16M4 16h16"/>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center">
+        <div class="absolute inset-0 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=2000" 
+                 alt="Luxury Estate" 
+                 class="w-full h-full object-cover">
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+        
+        <div class="relative z-10 text-center text-white px-4">
+            <span class="block uppercase tracking-[0.4em] text-xs mb-6 opacity-90">Texas Luxury, Tailored Access</span>
+            <h1 class="text-6xl md:text-8xl mb-8 serif">Elevating the Standard</h1>
+            <div class="flex flex-col md:flex-row gap-6 justify-center mt-10">
+                <a href="#listings" class="btn-filled border-none">Browse Properties</a>
+                <a href="#team" class="bg-white/10 backdrop-blur-md border border-white/30 text-white px-10 py-3 uppercase text-[10px] tracking-[0.2em] hover:bg-white hover:text-black transition-all">Meet the Team</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Strait Difference -->
+    <section id="team" class="section-padding bg-white">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+                <div class="reveal">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=800" 
+                         alt="Tamara Strait" 
+                         class="w-full h-auto grayscale-[20%] hover:grayscale-0 transition-all duration-700">
+                </div>
+                <div class="reveal">
+                    <span class="text-xs uppercase tracking-[0.3em] text-[#b8926a] mb-4 block">Our Story</span>
+                    <h2 class="text-5xl md:text-6xl mb-8 serif italic">The Strait Luxury <br>Difference</h2>
+                    <p class="text-gray-600 font-light text-lg mb-8 leading-relaxed">
+                        Led by Tamara Strait, our team brings deep roots and discretion to every transaction. We know the land, the lifestyle, and what matters most. Whether you’re looking for a Texas Hill Country ranch or a modern estate in Boerne, we deliver white-glove service.
+                    </p>
+                    <div class="space-y-8">
+                        <div class="feature-card">
+                            <h3 class="text-xl serif mb-2">01. Staging & Prep</h3>
+                            <p class="text-sm text-gray-500 font-light">Tamara preps your home with world-class staging to showcase its uniqueness.</p>
+                        </div>
+                        <div class="feature-card">
+                            <h3 class="text-xl serif mb-2">02. Elite Marketing</h3>
+                            <p class="text-sm text-gray-500 font-light">In-house experts maximize each detail of your listing with industry-leading media.</p>
+                        </div>
+                        <div class="feature-card">
+                            <h3 class="text-xl serif mb-2">03. Personalized Process</h3>
+                            <p class="text-sm text-gray-500 font-light">Work directly with our team from start to finish. You're never just a number.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Properties Grid -->
+    <section id="listings" class="section-padding bg-[#faf9f6]">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 reveal">
+                <div>
+                    <h2 class="text-5xl serif mb-4">Curated Collection</h2>
+                    <p class="text-xs uppercase tracking-widest text-gray-400">Featured Texas Estates</p>
+                </div>
+                <a href="#" class="text-[10px] uppercase tracking-[0.2em] border-b border-black pb-1 hover:text-[#b8926a] hover:border-[#b8926a] transition-all">View All Listings</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Property 1 -->
+                <div class="group reveal">
+                    <div class="overflow-hidden mb-6 relative aspect-[16/10]">
+                        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&q=80&w=1200" alt="Estate" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+                        <div class="absolute top-4 right-4 bg-white/90 px-4 py-1 text-[10px] uppercase tracking-widest">For Sale</div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-2xl serif mb-1 italic">317 Limestone Creek</h3>
+                            <p class="text-xs text-gray-400 uppercase tracking-widest">Hill Country Village, TX</p>
+                        </div>
+                        <p class="text-xl serif">$7,990,000</p>
+                    </div>
+                </div>
+
+                <!-- Property 2 -->
+                <div class="group reveal">
+                    <div class="overflow-hidden mb-6 relative aspect-[16/10]">
+                        <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&q=80&w=1200" alt="Estate" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+                        <div class="absolute top-4 right-4 bg-white/90 px-4 py-1 text-[10px] uppercase tracking-widest">For Sale</div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-2xl serif mb-1 italic">25 Bimini Way</h3>
+                            <p class="text-xs text-gray-400 uppercase tracking-widest">Rockport, TX</p>
+                        </div>
+                        <p class="text-xl serif">$2,690,000</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section-padding bg-white border-y border-gray-100">
+        <div class="max-w-4xl mx-auto px-8 text-center reveal">
+            <span class="text-4xl text-[#b8926a] serif mb-8 block">“</span>
+            <p class="text-2xl md:text-3xl serif italic leading-relaxed mb-10">
+                "Tamara absolutely went above and beyond! In every interaction, we felt that she truly cared about the sale of our home as much as we did. She is tenacious, intelligent, and confident."
+            </p>
+            <p class="uppercase tracking-[0.3em] text-xs font-medium">— The Lauerman Family</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding bg-white">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20">
+                <div class="reveal">
+                    <h2 class="text-5xl md:text-6xl serif mb-8">Let's Connect</h2>
+                    <p class="text-gray-500 font-light mb-12">Whether you are buying or selling, we are here to provide the local insight and luxury service you deserve.</p>
+                    
+                    <div class="space-y-6 text-sm uppercase tracking-widest">
+                        <p><span class="text-[#b8926a]">Call:</span> (210) 790-3277</p>
+                        <p><span class="text-[#b8926a]">Email:</span> tamara@straitluxury.com</p>
+                        <p><span class="text-[#b8926a]">Visit:</span> 23702 IH-10 W, San Antonio, TX 78257</p>
+                    </div>
+                </div>
+                
+                <form class="reveal space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <input type="text" placeholder="FULL NAME" class="w-full border-b border-gray-300 py-4 focus:outline-none focus:border-black text-[10px] tracking-widest bg-transparent">
+                        <input type="email" placeholder="EMAIL ADDRESS" class="w-full border-b border-gray-300 py-4 focus:outline-none focus:border-black text-[10px] tracking-widest bg-transparent">
+                    </div>
+                    <textarea rows="4" placeholder="MESSAGE" class="w-full border-b border-gray-300 py-4 focus:outline-none focus:border-black text-[10px] tracking-widest bg-transparent"></textarea>
+                    <button type="submit" class="btn-filled w-full md:w-auto">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#1a1a1a] text-white pt-20 pb-10 px-8">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+            <div class="col-span-1 md:col-span-2">
+                <div class="text-3xl tracking-[0.3em] serif uppercase mb-8">
+                    Strait <span class="font-light">Luxury</span>
+                </div>
+                <p class="text-gray-400 max-w-sm text-sm font-light leading-loose">
+                    Defining Texas luxury real estate with discretion, expertise, and a commitment to excellence. Serving San Antonio, Boerne, and the Texas Hill Country.
+                </p>
+            </div>
+            <div>
+                <h4 class="text-[10px] uppercase tracking-[0.3em] mb-8 opacity-50">Navigation</h4>
+                <ul class="space-y-4 text-xs tracking-widest font-light">
+                    <li><a href="#home" class="hover:text-[#b8926a]">Home</a></li>
+                    <li><a href="#listings" class="hover:text-[#b8926a]">Search Properties</a></li>
+                    <li><a href="#neighborhoods" class="hover:text-[#b8926a]">Neighborhoods</a></li>
+                    <li><a href="#contact" class="hover:text-[#b8926a]">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-[10px] uppercase tracking-[0.3em] mb-8 opacity-50">Follow</h4>
+                <ul class="space-y-4 text-xs tracking-widest font-light">
+                    <li>Instagram</li>
+                    <li>Facebook</li>
+                    <li>LinkedIn</li>
+                    <li>Youtube</li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between text-[9px] uppercase tracking-[0.2em] text-gray-500">
+            <p>© 2026 Strait Luxury. All rights reserved.</p>
+            <div class="flex space-x-6 mt-4 md:mt-0">
+                <a href="#">Privacy Policy</a>
+                <p>Designed for Excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('py-4', 'shadow-sm');
+                nav.classList.remove('py-6');
+            } else {
+                nav.classList.add('py-6');
+                nav.classList.remove('py-4', 'shadow-sm');
+            }
+        });
+
+        // Simple Reveal Animation
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 150;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+
+        window.addEventListener("scroll", reveal);
+        // Trigger once on load
+        window.onload = reveal;
+    </script>
+</body>
+</html>
